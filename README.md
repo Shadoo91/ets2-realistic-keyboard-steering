@@ -1,6 +1,6 @@
 # RKS-Tastaturlenkung v1.10.6 (ETS2 & ATS)
 
-🔗 **[➔ DOWNLOAD LATEST RKS-INSTALLER (CLICK HERE)](https://github.com/Shadoo91/ets2-realistic-keyboard-steering/releases/download/v1.10.4/RKS_Installer_v1.10.6.exe)**
+🔗 **[➔ DOWNLOAD LATEST RKS-INSTALLER (CLICK HERE)](https://github.com/Shadoo91/ets2-realistic-keyboard-steering/releases/download/v1.10.6/RKS-MOD_Installer.exe)**
 
 ⚠ **IMPORTANT / WICHTIG:**
 - This modification ONLY works if you use the GitHub installer AND stay subscribed to the Steam Workshop mod!
